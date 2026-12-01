@@ -2,61 +2,301 @@
   {
     "rank": 1,
     "category": "Entertainment",
-    "headline": "Portuguese Film 'Come With Me' Premieres at IFFI 2026",
-    "summary": "The Portuguese feature film 'Come With Me' celebrated its world premiere at the 57th International Film Festival of India in Goa. The movie emphasizes human connections, friendship, and the shared magic of the theatrical cinema experience."
+    "headline": "57th International Film Festival of India Concludes in Goa",
+    "summary": "The 57th International Film Festival of India (IFFI) wrapped up in Goa with a grand closing ceremony. The event marked the end of a multi-day celebration of international cinema."
   },
   {
     "rank": 2,
-    "category": "Entertainment",
-    "headline": "'Hanuman Ansh' Showcased at IFFI 2026",
-    "summary": "Director Vishal Chaturvedi presented 'Hanuman Ansh' in the Indian Panorama section at the 57th IFFI in Goa. The film explores the spiritual journey and self-discovery message of Neem Karoli Baba."
+    "category": "Civic",
+    "headline": "Goa Reconstitutes Dental Council Under New Act",
+    "summary": "The Goa government has reconstituted the State Dental Council in alignment with the National Dental Commission Act. The decision aims to update dental practice governance in the state."
   },
   {
     "rank": 3,
-    "category": "Entertainment",
-    "headline": "Prominent Filmmakers Reunite at IFFI 25 Years Later",
-    "summary": "Directors Ashutosh Gowariker, Farhan Akhtar, and Madhur Bhandarkar reunited at the 57th IFFI in Goa to mark 25 years since their 2001 Hindi films. They reflected on creative freedom and unconventional storytelling in modern cinema."
+    "category": "Politics",
+    "headline": "Revolutionary Goans Launch Campaign to Gather Voters' Views",
+    "summary": "The Revolutionary Goans party has launched a new public campaign to collect feedback and opinions directly from local voters. The initiative aims to shape the party's platform based on public input."
   },
   {
     "rank": 4,
-    "category": "Civic",
-    "headline": "Supreme Court Stays Clearances for Karapur Lodha Project",
-    "summary": "The Supreme Court has issued an interim stay on technical clearances and construction licenses for the first four buildings of the House of Abhinandan Lodha project in Karapur. The statement was confirmed by Claude Alvares of the Goa Foundation."
+    "category": "Politics",
+    "headline": "Gen Z and Millennials Make Up Nearly Half of Goa's Voters",
+    "summary": "Demographic data reveals that young voters, comprising Gen Z and Millennials, now account for almost half of Goa's total electorate. This shift highlights the growing influence of younger generations in upcoming elections."
   },
   {
     "rank": 5,
-    "category": "Crime",
-    "headline": "Vagator Club Manager Booked for Noise Pollution",
-    "summary": "Anjuna Police have registered a case against the manager of Baaree Club in Vagator for allegedly playing amplified music without approval. The action was taken under the Noise Pollution Rules and Environment Protection Act."
+    "category": "Tourism",
+    "headline": "Goa Tourism Industry Braces for Quieter Winter Season",
+    "summary": "Popular tourist destination Goa may see reduced visitor numbers and quieter beaches during the winter months. Industry stakeholders are keeping a close watch on booking trends."
   },
   {
     "rank": 6,
     "category": "Politics",
-    "headline": "ABVP Sweeps Goa University Student Council Elections",
-    "summary": "The Akhil Bharatiya Vidyarthi Parishad secured all nine seats in the Goa University Student Council elections. Kalpesh Santosh Walke was elected as Chairman, while Shreyansh Tulshidas Naik won the Secretary post."
+    "headline": "Congress Alleges Malpractices in Goa University Student Elections",
+    "summary": "The Congress party has alleged that rival groups used cash inducements and intimidation tactics during the Goa University student council polls. They have demanded a review of the election conduct."
   },
   {
     "rank": 7,
-    "category": "Weather",
-    "headline": "Unseasonal Rains Hit Parts of Goa",
-    "summary": "Parts of Goa, including Sattari, Bicholim, and Ponda, experienced unseasonal rainfall and thunderstorms. Minimum temperatures across the state continue to stay above normal, with Panaji recording 25°C."
+    "category": "Entertainment",
+    "headline": "57th IFFI Ends Nine-Day Run in Goa",
+    "summary": "The 57th International Film Festival of India came to a close in Goa after nine days of film screenings and industry events. The festival showcased diverse cinematic talent from around the globe."
   },
   {
     "rank": 8,
-    "category": "General",
-    "headline": "Man Dies After Fall at Navelim Construction Site",
-    "summary": "A 31-year-old worker from West Bengal died at Goa Medical College following a fall from the third floor of an under-construction building in Navelim. He passed away while undergoing treatment for his injuries."
+    "category": "Politics",
+    "headline": "Goa Minister Urges Priority Employment and Contracts for Locals",
+    "summary": "A Goa state minister has called for prioritizing local youth in job opportunities and ensuring local contractors receive work preferences. The proposal aims to boost employment and economic growth for residents."
   },
   {
     "rank": 9,
     "category": "Sports",
-    "headline": "Amaira Dhumatker Wins Historic Gold in National Badminton",
-    "summary": "Amaira Amar Dhumatker secured Goa's first-ever gold medal in the girls' singles category at the U-11 Badminton National Championship in Raipur."
+    "headline": "FC Goa Targets Consecutive ISL Victory Against Kerala Blasters",
+    "summary": "FC Goa is aiming to secure back-to-back victories in the Indian Super League as they prepare to face Kerala Blasters. Both teams are looking to climb higher in the league standings."
   },
   {
     "rank": 10,
+    "category": "Business",
+    "headline": "Goa Cooperative Bank Partners with ICAR-KVK for Training Drive",
+    "summary": "Goa Cooperative Bank has partnered with ICAR-KVK to conduct training programs for local farmers and entrepreneurs. The campaign focuses on agricultural development and financial literacy."
+  },
+  {
+    "rank": 11,
+    "category": "Crime",
+    "headline": "Goa Registers 20 to 25 Cybercrime Victims Daily",
+    "summary": "Official statistics reveal that Goa records between 20 and 25 cybercrime victims every day. Authorities are emphasizing public awareness to counter online fraud."
+  },
+  {
+    "rank": 12,
+    "category": "General",
+    "headline": "Goa Catholic Schools Use Media and Art to Address AI Impact",
+    "summary": "Catholic educational institutions in Goa are using art and media programs to teach students about human dignity in the era of Artificial Intelligence. The initiative encourages critical thinking on technological advancements."
+  },
+  {
+    "rank": 13,
+    "category": "Civic",
+    "headline": "Goa Forest Department Strengthens Marine Wildlife Rescue Efforts",
+    "summary": "The Goa Forest Department has upgraded its infrastructure and response mechanisms to protect marine wildlife and address environmental offenses. The move aims to enhance rescue operations along the coast."
+  },
+  {
+    "rank": 14,
+    "category": "Civic",
+    "headline": "Save Old Goa Panel Demands Master Plan and Security for Annual Feast",
+    "summary": "The Save Old Goa committee has requested a comprehensive master plan and heightened security arrangements for the upcoming annual feast. They highlighted concerns regarding crowd management and heritage protection."
+  },
+  {
+    "rank": 15,
+    "category": "General",
+    "headline": "Hundreds of Pilgrims Walk to Old Goa for Annual Pilgrimage",
+    "summary": "Around 700 pilgrims participated in a walking pilgrimage to Old Goa as part of annual religious observances. Devotees traveled on foot to pay homage at the historic site."
+  },
+  {
+    "rank": 16,
+    "category": "Crime",
+    "headline": "High Court Orders Contempt Action Over Narkasur Noise Violations",
+    "summary": "The High Court has ordered contempt proceedings against 23 individuals for violating noise regulation norms during Narkasur festivities. The action follows repeated warnings regarding decibel limits."
+  },
+  {
+    "rank": 17,
+    "category": "Civic",
+    "headline": "Goa's Infrastructure Expansion Fails to Reduce Traffic Congestion",
+    "summary": "Despite significant infrastructure development in recent years, severe traffic congestion persists across major routes in Goa. Commuters continue to call for better traffic management solutions."
+  },
+  {
+    "rank": 18,
     "category": "Politics",
-    "headline": "Defective VVPATs Identified During South Goa Checks",
-    "summary": "Election officials completed first-level checking of 175 EVM and VVPAT units in South Goa ahead of the 2027 state elections. While 166 units were passed as fit, nine VVPATs were found to be defective."
+    "headline": "Chief Minister Sawant Briefs Party Leadership on Election Strategy",
+    "summary": "Goa Chief Minister Pramod Sawant met with senior party leadership to outline strategic preparations for upcoming elections. Discussions focused on key development goals and outreach plans."
+  },
+  {
+    "rank": 19,
+    "category": "Civic",
+    "headline": "Moira Village Gets Fair Price Shop After 2.5 Years",
+    "summary": "Residents of Moira village can now access subsidized essential commodities following the reopening of a fair price ration shop after a 2.5-year gap."
+  },
+  {
+    "rank": 20,
+    "category": "Crime",
+    "headline": "Illegal Blast Fishing Concerns Rise in Cotigao and Poinguinim",
+    "summary": "Residents of Cotigao and Poinguinim have raised concerns over illegal blast fishing in local river stretches. Environmentalists fear severe harm to aquatic life and ecosystem degradation."
+  },
+  {
+    "rank": 21,
+    "category": "Civic",
+    "headline": "Goa Begins Field Enumeration Following Self-Survey Phase",
+    "summary": "Authorities in Goa have initiated the field enumeration phase following the completion of the initial self-survey process. Officials will visit households to verify details directly."
+  },
+  {
+    "rank": 22,
+    "category": "Business",
+    "headline": "Goa Government Promises LPG Scheme Payouts Within Eight Days",
+    "summary": "The state government has committed to clearing pending payments under its LPG subsidy scheme within eight days. Beneficiaries had been awaiting the disbursement of funds."
+  },
+  {
+    "rank": 23,
+    "category": "Tourism",
+    "headline": "Experts Advocate Adaptive Reuse for Goa's Heritage Buildings",
+    "summary": "Heritage advocates are encouraging the adaptive reuse of Goa's historical buildings for cultural events and tourism. The proposal aims to preserve architectural legacy while generating local revenue."
+  },
+  {
+    "rank": 24,
+    "category": "Politics",
+    "headline": "Scheduled Tribe Group to Contest 15 Goa Seats Over Quotas",
+    "summary": "A Scheduled Tribe organization in Goa announced plans to contest 15 assembly seats independently over delays in granting political reservation. The group cited frustration with lack of government action."
+  },
+  {
+    "rank": 25,
+    "category": "Entertainment",
+    "headline": "IFFI Wraps Up in Goa Celebrating International Filmmaking Talent",
+    "summary": "The International Film Festival of India concluded its latest edition in Goa, honoring international cinema and emerging directors. The event featured screenings, workshops, and awards ceremonies."
+  },
+  {
+    "rank": 26,
+    "category": "General",
+    "headline": "Sangini Initiative Launched to Drive Women's Empowerment in Goa",
+    "summary": "The 'Sangini' project has launched across Goa to promote self-reliance and financial independence among women. The initiative offers skill development workshops and community support."
+  },
+  {
+    "rank": 27,
+    "category": "Civic",
+    "headline": "Sancoale Residents Demand Carrying Capacity Study for Village",
+    "summary": "Residents of Sancoale have urged authorities to conduct a formal carrying capacity study before approving further construction projects. Villagers expressed concerns over environmental strain and utility shortages."
+  },
+  {
+    "rank": 28,
+    "category": "Business",
+    "headline": "Automobile Corporation of Goa Sets December 4 Record Date",
+    "summary": "Automobile Corporation of Goa has declared December 4 as the record date to determine eligible shareholders for an upcoming auditor postal ballot."
+  },
+  {
+    "rank": 29,
+    "category": "Business",
+    "headline": "FSSAI Files Case Against Bisleri Official in Goa Over Failed Water Samples",
+    "summary": "The Food Safety and Standards Authority of India has filed a legal case against a Bisleri official in Goa after drinking water samples failed quality standards."
+  },
+  {
+    "rank": 30,
+    "category": "General",
+    "headline": "Goa to Distribute Tablets in Primary Schools and Set Up AI Labs",
+    "summary": "The Goa government announced plans to provide digital tablets to primary school students and establish artificial intelligence labs in professional colleges across the state."
+  },
+  {
+    "rank": 31,
+    "category": "Politics",
+    "headline": "ST Political Reservation Issue to Be Resolved in 7 Days: Speaker",
+    "summary": "Goa Assembly Speaker Ramesh Tawadkar stated that the pending political reservation issue for Scheduled Tribes will be resolved within seven days."
+  },
+  {
+    "rank": 32,
+    "category": "Politics",
+    "headline": "AAP Alleges Attack on 'Mhargai Mukti Yatra' by BJP Workers",
+    "summary": "The Aam Aadmi Party has alleged a third attack on its 'Mhargai Mukti Yatra' rally in Goa, accusing local BJP leaders of organizing the disruption."
+  },
+  {
+    "rank": 33,
+    "category": "General",
+    "headline": "Biker Completes Bangalore to Goa Road Trip on Transalp 750",
+    "summary": "A motorcycle enthusiast documented a long-distance road trip from Bangalore to Goa riding a Honda Transalp 750 as part of an organized group event."
+  },
+  {
+    "rank": 34,
+    "category": "Crime",
+    "headline": "Goa Residents Lose Over ₹70 Crore to Cyber Fraud",
+    "summary": "Goa Director General of Police Alok Kumar revealed that state residents have lost more than ₹70 crore to cybercriminals. Law enforcement agencies are stepping up measures to tackle digital scams."
+  },
+  {
+    "rank": 35,
+    "category": "Crime",
+    "headline": "Cyber Fraud Financial Losses Drop 40% in Goa Despite High Complaints",
+    "summary": "While daily cybercrime complaints remain elevated, Goa Police reported a 40% reduction in total financial losses from online scams due to faster response times."
+  },
+  {
+    "rank": 36,
+    "category": "Sports",
+    "headline": "FC Goa vs Kerala Blasters: ISL Match Preview and Stats",
+    "summary": "FC Goa and Kerala Blasters prepare for their upcoming Indian Super League encounter. Recent head-to-head stats indicate a closely contested match between the two teams."
+  },
+  {
+    "rank": 37,
+    "category": "General",
+    "headline": "Goa Students Study Human Communication Trends in the AI Era",
+    "summary": "Educational workshops in Goa brought together students to explore how artificial intelligence influences human connection and modern communication methods."
+  },
+  {
+    "rank": 38,
+    "category": "Crime",
+    "headline": "ED Seizes ₹57 Lakh in Mahesh Timber Bank Fraud Investigation",
+    "summary": "The Enforcement Directorate seized ₹57 lakh in cash from an associate connected to the Mahesh Timber bank loan fraud case as part of an ongoing investigation."
+  },
+  {
+    "rank": 39,
+    "category": "Business",
+    "headline": "Bisleri Goa Representative Facing Legal Action Over Substandard Water",
+    "summary": "Food safety officials in Goa have initiated legal proceedings against a Bisleri representative following laboratory reports showing failed drinking water samples."
+  },
+  {
+    "rank": 40,
+    "category": "General",
+    "headline": "Migratory Birds Visit Goa Despite Degrading Wetlands",
+    "summary": "Environmental observers report that migratory birds continue arriving in Goa for the winter, despite ongoing habitat degradation in local wetlands."
+  },
+  {
+    "rank": 41,
+    "category": "Civic",
+    "headline": "Goa Revises Building Norms to Allow Higher FAR and 40-Metre Heights",
+    "summary": "The Goa government has updated building regulations to allow a Floor Area Ratio of up to 300 and permissible building heights up to 40 metres."
+  },
+  {
+    "rank": 42,
+    "category": "Business",
+    "headline": "Encube's Goa Unit Generates Nearly 90% of First-Half Revenue",
+    "summary": "Encube Ethicals reported that its Goa manufacturing facility accounted for 89.22% of the company's total revenue in the first half of the financial year."
+  },
+  {
+    "rank": 43,
+    "category": "General",
+    "headline": "Aldona Parish Marks Start of New Liturgical Year",
+    "summary": "The Catholic parish of Aldona welcomed the start of the new liturgical calendar with special religious ceremonies and mass services."
+  },
+  {
+    "rank": 44,
+    "category": "Entertainment",
+    "headline": "Sanjay Leela Bhansali Searching for Holiday Home in Goa",
+    "summary": "Prominent film director Sanjay Leela Bhansali is reportedly looking to purchase a luxury holiday home in Goa."
+  },
+  {
+    "rank": 45,
+    "category": "Politics",
+    "headline": "Internal Feud Complicates Congress Alliance Strategy in Goa",
+    "summary": "An ongoing disagreement between leaders Parab and Borkar has created challenges for the Congress party's efforts to finalize electoral alliances in Goa."
+  },
+  {
+    "rank": 46,
+    "category": "Politics",
+    "headline": "ST Community Accuses BJP Government of Delaying Political Quotas",
+    "summary": "Scheduled Tribe representatives in Goa accused the ruling BJP of intentionally delaying the implementation of political reservations for the community."
+  },
+  {
+    "rank": 47,
+    "category": "Entertainment",
+    "headline": "Film Screenings and Industry Events Conclude at 57th IFFI Goa",
+    "summary": "The 57th International Film Festival of India concluded in Goa following film screenings, industry sessions, and business activities at the Film Bazaar."
+  },
+  {
+    "rank": 48,
+    "category": "Politics",
+    "headline": "ABVP Sweeps Goa University Student Council Elections",
+    "summary": "The Akhil Bharatiya Vidyarthi Parishad secured a complete victory by winning all nine seats in the Goa University student council elections."
+  },
+  {
+    "rank": 49,
+    "category": "Civic",
+    "headline": "Khola Beach Will Not Be Declared Turtle Nesting Site, Says Chief Minister",
+    "summary": "Chief Minister Pramod Sawant announced that Khola beach will not be officially designated as a turtle nesting site under state environmental policies."
+  },
+  {
+    "rank": 50,
+    "category": "Politics",
+    "headline": "AAP Alleges Targeted Attacks by BJP on Goa Campaign Meetings",
+    "summary": "The Aam Aadmi Party accused the BJP of repeatedly disturbing its campaign gatherings and threatening volunteers across various parts of Goa."
   }
 ]
