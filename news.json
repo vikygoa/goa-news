@@ -1,212 +1,302 @@
 [
   {
     "rank": 1,
-    "category": "Crime",
-    "headline": "Goa DJ and Drug Kingpin Arrested in ₹1 Crore Cocaine Network Case",
-    "summary": "Telangana's EAGLE Force and police arrested an absconding drug kingpin and a Goa-based DJ linked to an interstate cocaine network worth ₹1 crore."
+    "category": "Tourism",
+    "headline": "Coorg Tops 2026 Google Travel Search Trends",
+    "summary": "Coorg has emerged as India's most searched travel destination on Google for 2026. It surpassed popular tourist spots including Goa and Sri Lanka."
   },
   {
     "rank": 2,
-    "category": "Politics",
-    "headline": "Goa CM and Lawmakers Question Proposed Assembly Expansion to 60 Seats",
-    "summary": "Chief Minister Pramod Sawant stated that expanding the Goa Assembly to 60 seats post-delimitation is unnecessary for a small state, drawing broad cross-party support."
+    "category": "Tourism",
+    "headline": "Coorg Beats Goa and Kashmir in Google Search Rankings",
+    "summary": "According to Google's 2026 travel trend list, Coorg secured the top spot among Indian destinations. The hill station outranked major tourist hubs like Goa and Kashmir."
   },
   {
     "rank": 3,
-    "category": "Crime",
-    "headline": "Hotel Worker Arrested for Assaulting French Teenager in Palolem",
-    "summary": "Goa Police arrested a hotel employee for allegedly raping a 14-year-old French tourist in Palolem. A zero FIR was initially registered following the victim's complaint."
+    "category": "Tourism",
+    "headline": "Coorg Outperforms Goa in Trending Destination Searches",
+    "summary": "Coorg led Google search trends for 2026 travel destinations in India. It ranked higher than traditional favourites such as Goa, Kashmir, and Sri Lanka."
   },
   {
     "rank": 4,
-    "category": "Tourism",
-    "headline": "Goa Diversifies Tourism Pitch Beyond Beaches to Hinterland and Temples",
-    "summary": "Goa Tourism is broadening its appeal by actively promoting hinterland exploration, temple trails, monsoon adventures, and local heritage."
+    "category": "Crime",
+    "headline": "Goa DJ Arrested in ₹1 Crore Hyderabad Cocaine Bust",
+    "summary": "Hyderabad police arrested a Goa-based DJ linked to an interstate drug syndicate. The network was reportedly involved in dealing cocaine worth over ₹1 crore."
   },
   {
     "rank": 5,
-    "category": "Tourism",
-    "headline": "Traveler Shares Road Trip Experience Across South India to Goa",
-    "summary": "A motoring enthusiast documented a multi-state road travel route passing through Mysore, Wayanad, and Coastal Karnataka before reaching Goa."
+    "category": "Crime",
+    "headline": "Absconding Drug Kingpin Arrested in Goa",
+    "summary": "Law enforcement authorities have apprehended a fleeing drug syndicate kingpin in Goa. The suspect was wanted in connection with illegal narcotics trafficking."
   },
   {
     "rank": 6,
-    "category": "General",
-    "headline": "Bicholim Deputy Collector Shubham Naik Dies in Road Accident",
-    "summary": "Shubham Naik, the Deputy Collector of Bicholim taluka in North Goa, passed away following a tragic road collision."
+    "category": "Crime",
+    "headline": "Telangana EAGLE Force Arrests Cocaine Suspect in Goa",
+    "summary": "Telangana's EAGLE Force busted an interstate cocaine operation during a raid in Goa. An accused individual connected to the drug network was taken into custody."
   },
   {
     "rank": 7,
-    "category": "Tourism",
-    "headline": "Goa Faces Stiff Travel Competition as Coorg and Sri Lanka Surge in Popularity",
-    "summary": "Online search patterns and tourist preferences show growing interest in destinations like Coorg, Sri Lanka, and Gokarna over traditional trips to Goa."
+    "category": "General",
+    "headline": "Tourist Dies in Head-On Vehicle Collision in Candolim",
+    "summary": "A fatal head-on collision between vehicles in Candolim resulted in the death of a tourist. Police have initiated an investigation into the crash."
   },
   {
     "rank": 8,
-    "category": "Sports",
-    "headline": "BCCI to Hold IPL Stakeholders Meeting and Felicitate Jay Shah in Goa",
-    "summary": "The BCCI will host an IPL stakeholders meeting in Goa on December 15 ahead of the player auction, where outgoing secretary Jay Shah will be felicitated."
+    "category": "General",
+    "headline": "Woman Riding Scooter Killed in Candolim Car Crash",
+    "summary": "A woman lost her life after a Delhi-registered car struck her scooter in Candolim. Authorities are inspecting the crash site and investigating the accident."
   },
   {
     "rank": 9,
-    "category": "Business",
-    "headline": "NDDB Takes Over Goa Dairy Management for Five Years to Initiate Revival",
-    "summary": "The National Dairy Development Board has assumed operational control of Goa Dairy for a five-year period to implement a recovery plan."
+    "category": "General",
+    "headline": "Fatal Collision in Candolim Claims Woman Rider's Life",
+    "summary": "A female scooter rider died following a head-on traffic accident in Candolim. Local police responded to the scene to conduct preliminary inquiries."
   },
   {
     "rank": 10,
-    "category": "Tourism",
-    "headline": "Gen Z Travelers Shift Preference to Varkala and Gokarna for New Year's Eve",
-    "summary": "Younger tourists are increasingly opting for quieter coastal locations like Varkala and Gokarna over Goa for year-end celebrations."
+    "category": "Politics",
+    "headline": "Goa CM Questions Proposed Assembly Expansion to 60 Seats",
+    "summary": "Chief Minister Pramod Sawant questioned the proposed 50% increase in Goa Assembly seats post-delimitation. He stated that 60 MLAs would be excessive for a small state."
   },
   {
     "rank": 11,
-    "category": "General",
-    "headline": "Bengaluru-Goa Vande Bharat Train Trip Offers Scenic Views of Western Ghats",
-    "summary": "The 13-hour Vande Bharat rail service connecting Bengaluru to Goa provides passengers with panoramic views across the Western Ghats."
+    "category": "Politics",
+    "headline": "Survey Shows High Approval Ratings for Goa CM Sawant",
+    "summary": "A C-Voter survey revealed that Chief Minister Pramod Sawant secured a 70% approval rating. Additionally, 62% of respondents expressed support for the state government."
   },
   {
     "rank": 12,
-    "category": "Entertainment",
-    "headline": "Goan Culinary Heritage Showcased at Serendipity Arts Festival",
-    "summary": "The upcoming Serendipity Arts Festival will highlight traditional Goan food culture, featuring forgotten home recipes and seafood heritage."
+    "category": "Politics",
+    "headline": "Cross-Party Support Emerges Against 60 Goa Assembly Seats",
+    "summary": "Political leaders across parties echoed Chief Minister Sawant's view on assembly delimitation. Many agreed that expanding the Goa Assembly to 60 seats is unnecessary."
   },
   {
     "rank": 13,
-    "category": "Politics",
-    "headline": "Demand for Tribal Political Reservations Creates Pressure in Goa Politics",
-    "summary": "The persistent call for political quota reservations for tribal communities is expected to influence upcoming electoral dynamics in the state."
+    "category": "Sports",
+    "headline": "BCCI to Honor Jay Shah at Goa IPL Meeting",
+    "summary": "The BCCI will felicitate ICC Chairman-elect Jay Shah during an IPL stakeholders meeting in Goa on December 15. The event will bring together key cricket administrators."
   },
   {
     "rank": 14,
-    "category": "General",
-    "headline": "Ukrainian Tourist Wins Praise Online for Helpful Act on Goa Beach",
-    "summary": "Social media users commended a Ukrainian tourist in Goa after video footage captured his thoughtful gesture at a local beach."
+    "category": "Sports",
+    "headline": "Goa-Chhattisgarh Ranji Match Ends in Draw",
+    "summary": "The multi-day cricket match between Goa and Chhattisgarh concluded without a decisive result. Both teams shared points following the drawn fixture."
   },
   {
     "rank": 15,
-    "category": "Tourism",
-    "headline": "Goa Tourism Sector Reports Slowdown Ahead of Peak Winter Season",
-    "summary": "Tourism operators across Goa report reduced footfalls and slower booking rates heading into what is typically the peak winter holiday period."
+    "category": "Entertainment",
+    "headline": "Akshay Kumar to Join ISPL Season 4 in Goa",
+    "summary": "Actor Akshay Kumar is set to participate in Season 4 of the Indian Street Premier League in Goa. His presence aims to boost star power for the event."
   },
   {
     "rank": 16,
-    "category": "Business",
-    "headline": "Restaurants Exceeding 36 Seats Barred From Green Category, Says AG",
-    "summary": "Goa's Advocate General clarified that dining establishments with a seating capacity above 36 seats cannot be classified under the green environmental category."
+    "category": "General",
+    "headline": "Goa Unveils 20-Foot Woven Christmas Cross",
+    "summary": "A 20-foot woven Christmas Cross showcasing 45 traditional crafts has been crafted in Goa. The artistic structure features contributions from 60 local artisans."
   },
   {
     "rank": 17,
-    "category": "Civic",
-    "headline": "Tenants in Goa No Longer Require Owner NOC for Voter Enrollment",
-    "summary": "Electoral authorities confirmed that tenant residents in Goa are not required to produce No Objection Certificates from property owners to enroll as voters."
+    "category": "Tourism",
+    "headline": "Road Trip Route Explores Western Coast to Goa",
+    "summary": "A detailed travel itinerary highlights a scenic drive from Pune to Goa via Mysuru, Wayanad, and Malpe in a Tata Hexa. The journey covers key coastal and Ghat destinations."
   },
   {
     "rank": 18,
     "category": "Civic",
-    "headline": "Fire at Chimbel Waste Shed Sparks Garbage Concerns Among Locals",
-    "summary": "A fire broke out at a Material Recovery Facility shed in Chimbel, raising concerns among residents regarding unmanaged local waste accumulation."
+    "headline": "Goa Allocates ₹5,000 Crore for Long-Term Water Infrastructure",
+    "summary": "Water Resources Minister Subhash Shirodkar stated Goa spent ₹5,000 crore on water projects. He assured that the state will face no water shortages until 2037."
   },
   {
     "rank": 19,
-    "category": "Entertainment",
-    "headline": "Three-Day Tribal Festival Adi-Lokotsav Begins at Poinguinim",
-    "summary": "Poinguinim is hosting the three-day Adi-Lokotsav festival to showcase indigenous tribal art forms, culture, and traditions."
+    "category": "Business",
+    "headline": "Goa to Host Free Cybersecurity Conference by Positive Technologies",
+    "summary": "Positive Technologies is organizing a free cybersecurity event in Goa. The initiative coincides with India's digital economy crossing one billion users."
   },
   {
     "rank": 20,
-    "category": "Civic",
-    "headline": "Unmanaged Garbage Accumulation Raises Health Risks in Sancoale",
-    "summary": "Residents of Sancoale have raised concerns over uncleared waste heaps in public areas, citing potential health hazards."
+    "category": "Crime",
+    "headline": "Cottage Worker Arrested for Sexually Abusing Minor Tourist",
+    "summary": "Goa Police arrested a beach cottage employee for alleged sexual abuse of a minor French tourist. The incident took place at a coastal lodging facility."
   },
   {
     "rank": 21,
     "category": "Business",
-    "headline": "Other States Woo Entrepreneur Nikhil Kamath After He Rethinks Goa Investment",
-    "summary": "Ministers from Bihar, Andhra Pradesh, and Tamil Nadu invited entrepreneur Nikhil Kamath to invest in their states after he reconsidered his setup in Goa."
+    "headline": "Goa Implements Measures to Tackle Rising Inflation",
+    "summary": "Goa is taking steps to control inflation and protect household purchasing power. The state aims to mitigate economic pressures on local residents."
   },
   {
     "rank": 22,
-    "category": "Crime",
-    "headline": "Gold and Cash Worth Over ₹10 Lakh Stolen in Benaulim Burglaries",
-    "summary": "Unidentified burglars targeted residential flats in Benaulim, stealing cash and gold jewelry worth over ₹10 lakh."
+    "category": "Tourism",
+    "headline": "Goa's Iconic Blue Building Converted into GST Museum",
+    "summary": "Goa's historic 'Blue Building', known as Dharohar, has been transformed into India's Customs and GST Museum. The venue showcases the nation's tax history and heritage."
   },
   {
     "rank": 23,
-    "category": "Entertainment",
-    "headline": "Dr Vazrikar Appointed President of Upcoming Konkani Natya Sammelan",
-    "summary": "Renowned playwright Dr. Vazrikar has been named to head the upcoming edition of the Konkani Natya Sammelan theater event."
+    "category": "Tourism",
+    "headline": "Online Debate Compares Tourism in Sri Lanka and Goa",
+    "summary": "Social media users are comparing Sri Lanka and Goa as preferred vacation spots. Travelers cited cleaner beaches, better roads, and efficient transport in Sri Lanka."
   },
   {
     "rank": 24,
-    "category": "Politics",
-    "headline": "Stalls and Space Allocation at Margao Feast Fair Trigger Political Clash",
-    "summary": "Disagreements over venue setup and stall permissions at the traditional Old Market feast fair in Margao led to political friction among local leaders."
+    "category": "Business",
+    "headline": "Entrepreneur Nikhil Kamath Drops Goa Startup City Project",
+    "summary": "Businessman Nikhil Kamath abandoned plans to establish a startup city in Goa after 18 months of land acquisition challenges. He cited regulatory hurdles for giving up."
   },
   {
     "rank": 25,
-    "category": "Civic",
-    "headline": "Bambolim Pedestrian Footbridge Set for Completion by December 31",
-    "summary": "Construction of the pedestrian footbridge in Bambolim is progressing toward a revised target completion date of December 31."
+    "category": "Crime",
+    "headline": "Hotel Employee Arrested for Alleged Rape of French Teenager",
+    "summary": "A hotel staff member was taken into custody after a 14-year-old French tourist reported being raped in Palolem. Police are conducting further investigations."
   },
   {
     "rank": 26,
-    "category": "Politics",
-    "headline": "Mahila Congress Releases Booklet Targeting BJP on Women's Safety",
-    "summary": "The Goa Mahila Congress released a publication titled 'Goa Crime Times' criticizing the state government's performance on protecting women and children."
+    "category": "Crime",
+    "headline": "Man Arrested in Goa for Assaulting French Minor",
+    "summary": "Goa Police arrested a man who befriended a 14-year-old French girl on social media before allegedly assaulting her at a hotel. The suspect is currently in custody."
   },
   {
     "rank": 27,
-    "category": "Civic",
-    "headline": "Feast Fair Stalls Reduce Public Parking Availability in Margao",
-    "summary": "The setup of temporary fair stalls for the feast in Margao has severely reduced available public parking spaces for commuters."
+    "category": "Tourism",
+    "headline": "Goa Diversifies Tourism Pitch with Heritage and Monsoon Trails",
+    "summary": "Goa's tourism department is broadening its outreach by promoting temple trails and monsoon adventures. The shift aims to attract visitors beyond traditional beach tourism."
   },
   {
     "rank": 28,
-    "category": "Politics",
-    "headline": "Former Velsao Panch Questions Activists Following Railway Double Tracking",
-    "summary": "A former local panchayat member publicly questioned anti-double-tracking activists after railway track installation was completed in Velsao."
+    "category": "Business",
+    "headline": "Nikhil Kamath Cancels Plans for Startup Hub Near Goa",
+    "summary": "Entrepreneur Nikhil Kamath revealed he shelved a project to build a startup hub near Goa after trying for 18 months. He cited land acquisition difficulties as the reason."
   },
   {
     "rank": 29,
-    "category": "Business",
-    "headline": "Goa Equipment Operators Report Illegal Construction Machinery Registrations",
-    "summary": "Local machinery operators flagged concerns regarding unauthorized and illegal registration of heavy construction equipment operating in the state."
+    "category": "Tourism",
+    "headline": "New Riverside Venue Opens in North Goa",
+    "summary": "A hospitality spot named 'Ebb & Flow' has launched along the riverbank in North Goa. The destination offers dining and leisure experiences for visitors."
   },
   {
     "rank": 30,
-    "category": "Crime",
-    "headline": "Jharkhand Native Arrested Under POCSO Act in Sanguem",
-    "summary": "Goa Police arrested a youth hailing from Jharkhand following a POCSO complaint filed by a minor girl in Sanguem."
+    "category": "Tourism",
+    "headline": "Bengaluru-to-Goa Vande Bharat Train Journey Highlighted",
+    "summary": "Passengers on the 13-hour Vande Bharat train from Bengaluru to Goa enjoy views of the Western Ghats and onboard meals. The rail route provides a scenic travel experience."
   },
   {
     "rank": 31,
-    "category": "General",
-    "headline": "Firefighters Escape Unhurt During LPG Cylinder Explosion in Sao Jose de Areal",
-    "summary": "Fire personnel narrowly escaped injury when a cooking gas cylinder exploded while they were extinguishing a house fire in Sao Jose de Areal."
+    "category": "Politics",
+    "headline": "Tribal Reservation Demand Creates Political Debate in Goa",
+    "summary": "Demands for political quotas for tribal communities are impacting political strategies ahead of Goa elections. The issue presents challenges for the ruling party."
   },
   {
     "rank": 32,
-    "category": "Crime",
-    "headline": "Goa Court Rejects Bail Plea of Accused in Narcotics Case",
-    "summary": "A local court turned down a bail application filed by an accused involved in a commercial-quantity drug possession case."
+    "category": "Politics",
+    "headline": "Tensions Rise in Congress Over Goa Election Ticket Distribution",
+    "summary": "Disagreements have surfaced within the Goa Congress regarding ticket allocation between loyal party members and recent entrants."
   },
   {
     "rank": 33,
-    "category": "General",
-    "headline": "CISF Assists Airline Passenger in Recovering Lost iPhone at Goa Airport",
-    "summary": "CISF security officials coordinated with a local taxi driver to return a forgotten iPhone to a traveler before their flight took off."
+    "category": "Civic",
+    "headline": "Fire Breaks Out at Garbage Shed in Chimbel",
+    "summary": "A fire damaged a Material Recovery Facility shed in Chimbel, alarming local residents. Villagers expressed deep concern over unmanaged waste accumulation near the site."
   },
   {
     "rank": 34,
     "category": "Civic",
-    "headline": "Taluka Officials Directed to Remove Illegal Hoardings Across Goa by Dec 12",
-    "summary": "Goa authorities instructed taluka-level teams to inspect and remove all unauthorized outdoor billboards and hoardings by December 12."
+    "headline": "No Landlord NOC Required for Tenant Voter Registration in Goa",
+    "summary": "Electoral authorities clarified that tenants in Goa do not need a No Objection Certificate from landlords to register as voters."
   },
   {
     "rank": 35,
+    "category": "General",
+    "headline": "Female Biker Dies in Crash with SUV near Candolim",
+    "summary": "A woman riding a scooter died after colliding with an Innova car near the Candolim Panchayat office. Police have registered a case regarding the accident."
+  },
+  {
+    "rank": 36,
+    "category": "Business",
+    "headline": "AG Clarifies Environmental Category for Large Goa Restaurants",
+    "summary": "Goa's Advocate General stated that restaurants with over 36 seats cannot fall under the green environmental category. The ruling affects compliance standards for eateries."
+  },
+  {
+    "rank": 37,
+    "category": "General",
+    "headline": "Three-Day Adi-Lokotsav Cultural Festival Begins Friday in Poinguinim",
+    "summary": "Poinguinim will host the three-day Adi-Lokotsav festival starting Friday. The event will showcase indigenous tribal art, culture, and traditional performances."
+  },
+  {
+    "rank": 38,
+    "category": "Civic",
+    "headline": "Feast Fair Displaces Public Parking in Margao",
+    "summary": "The annual feast fair in Margao has taken over designated public parking spaces, causing severe traffic congestion in the commercial town."
+  },
+  {
+    "rank": 39,
+    "category": "Civic",
+    "headline": "Waste Crisis Raises Public Health Concerns in Sancoale",
+    "summary": "Mounting uncollected garbage in Sancoale has led to growing health concerns among local residents. Citizens are demanding immediate intervention from authorities."
+  },
+  {
+    "rank": 40,
+    "category": "Civic",
+    "headline": "Former Panch Questions Activists over Velsao Railway Double Tracking",
+    "summary": "A former panchayat member questioned local activists after double-tracking work along the railway line in Velsao was completed despite protests."
+  },
+  {
+    "rank": 41,
+    "category": "Business",
+    "headline": "States Woo Nikhil Kamath After Abandoned Goa Project",
+    "summary": "Ministers from Bihar, Andhra Pradesh, and Tamil Nadu invited entrepreneur Nikhil Kamath to invest in their states after he scrapped his Goa startup city project."
+  },
+  {
+    "rank": 42,
+    "category": "General",
+    "headline": "Serendipity Arts Festival Highlights Goa's Culinary Heritage",
+    "summary": "The upcoming Serendipity festival in Goa will showcase regional food traditions and forgotten coastal recipes. The event highlights local seafood culture."
+  },
+  {
+    "rank": 43,
+    "category": "General",
+    "headline": "Ukrainian Tourist Praised for Beach Cleanup Effort in Goa",
+    "summary": "Social media users commended a Ukrainian tourist for cleaning up litter on a Goa beach. His action drew widespread appreciation online."
+  },
+  {
+    "rank": 44,
     "category": "Politics",
-    "headline": "Civic Group Demands Reversion of Illegally Converted Comunidade Lands",
-    "summary": "Citizens group 'Enough is Enough' urged state authorities to restore improperly converted land back to traditional community-owned comunidades."
+    "headline": "Old Market Feast Fair Sparks Political Dispute in Margao",
+    "summary": "Venue allocation for the Old Market feast fair in Margao led to a political confrontation between local leaders and rival political groups."
+  },
+  {
+    "rank": 45,
+    "category": "Crime",
+    "headline": "Jharkhand Youth Arrested Under POCSO Act in Sanguem",
+    "summary": "Goa Police arrested a youth from Jharkhand in Sanguem following a complaint filed by a minor girl. The suspect faces charges under the POCSO Act."
+  },
+  {
+    "rank": 46,
+    "category": "Politics",
+    "headline": "Goa CM Reiterates Opposition to 60-Member Assembly",
+    "summary": "Chief Minister Pramod Sawant emphasized that increasing Goa's legislative assembly seats to 60 post-delimitation is excessive for the state's size."
+  },
+  {
+    "rank": 47,
+    "category": "Civic",
+    "headline": "High Court Rules Mala Property Must Serve Local Residents",
+    "summary": "The High Court ruled that a disputed public property in Mala should be utilized for local community needs rather than tourist facilities."
+  },
+  {
+    "rank": 48,
+    "category": "Civic",
+    "headline": "Authorities Set Dec 12 Deadline to Remove Illegal Hoardings",
+    "summary": "Taluka-level official teams in Goa have been instructed to remove all unauthorized billboards and hoardings by December 12."
+  },
+  {
+    "rank": 49,
+    "category": "Crime",
+    "headline": "Police Report No Recent Drug Drone Activity in Goa",
+    "summary": "Goa's Inspector General of Police stated that drug-smuggling drone activity was last reported eight months ago, confirming prompt action was taken."
+  },
+  {
+    "rank": 50,
+    "category": "Civic",
+    "headline": "Chimbel Residents Demand Relocation of Waste Collection Center",
+    "summary": "Following a fire at the local waste collection point, Chimbel residents demanded the immediate relocation of the waste facility away from residential areas."
   }
 ]
