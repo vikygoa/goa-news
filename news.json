@@ -1,194 +1,302 @@
 [
   {
     "rank": 1,
-    "category": "Politics",
-    "headline": "Rahul Gandhi to Host Youth Event in Goa",
-    "summary": "Congress leader Rahul Gandhi will visit Goa on December 19 for the 'Chhatron Ki Goonj' event. He plans to interact with local youth regarding education, employment, and regional issues."
+    "category": "General",
+    "headline": "PM extends greetings on Goa Liberation Day",
+    "summary": "Prime Minister Narendra Modi extended his greetings to the people of Goa on the occasion of Goa Liberation Day. Leaders across the country paid tribute to the freedom fighters who secured the state's liberation."
   },
   {
     "rank": 2,
     "category": "Politics",
-    "headline": "Goa CM Challenges Rahul Gandhi to Open Debate",
-    "summary": "Chief Minister Pramod Sawant challenged Congress leader Rahul Gandhi to a public debate on governance ahead of his scheduled visit to Goa."
+    "headline": "UN Security Council's past debate on Goa",
+    "summary": "A historical look back examines how the liberation of Goa in 1961 divided the UN Security Council at the time. The event remains a notable moment in international diplomatic history."
   },
   {
     "rank": 3,
     "category": "General",
-    "headline": "Trekkers Rescued Near Goa-Karnataka Border",
-    "summary": "Rescue teams successfully located and brought back a group of youths who lost their way in the dense forests of the Mhadei region along the Goa-Karnataka border."
+    "headline": "President Murmu pays tribute on Liberation Day",
+    "summary": "President Droupadi Murmu paid heartfelt tributes to the freedom fighters on Goa Liberation Day. She acknowledged their immense sacrifices in freeing the state from Portuguese rule."
   },
   {
     "rank": 4,
-    "category": "Crime",
-    "headline": "Key Suspect Arrested in Goa Casino Shootout and Extortion Case",
-    "summary": "Police arrested a prime suspect linked to the Lawrence Bishnoi gang in Madhya Pradesh following a firing incident and a ₹10 crore extortion attempt targeting a Goa casino owner."
+    "category": "Politics",
+    "headline": "CM Sawant challenges Rahul Gandhi to debate",
+    "summary": "Goa Chief Minister Pramod Sawant publicly challenged Rahul Gandhi to an open debate. The challenge came ahead of Gandhi's scheduled 'Chhatron Ki Goonj' youth event in the state."
   },
   {
     "rank": 5,
-    "category": "Tourism",
-    "headline": "Exploring Goa's Heritage Beyond Its Coastal Beaches",
-    "summary": "A travel feature highlights seven historic locations across Goa that showcase rich cultural heritage away from the traditional tourist beach routes."
+    "category": "Politics",
+    "headline": "Rahul Gandhi's youth outreach in Goa",
+    "summary": "Congress leader Rahul Gandhi focused on local issues such as jobs, land, and drugs during his youth outreach program in Goa. The interactive session emphasized listening to the concerns of Gen Z."
   },
   {
     "rank": 6,
-    "category": "Civic",
-    "headline": "Seminarians Raise Concerns Over Threats to Goa's Heritage",
-    "summary": "Students at Rachol Seminary voiced alarm over rapid and unplanned development projects that threaten to alter Goa's historical and natural landscapes."
+    "category": "Politics",
+    "headline": "Rahul Gandhi hosts 'Chhatron Ki Goonj'",
+    "summary": "Ahead of his Goa event, Rahul Gandhi reiterated a listening-first approach to address youth issues. The program aimed to engage students on pre-elections and the ongoing education crisis."
   },
   {
     "rank": 7,
-    "category": "Business",
-    "headline": "Footwear Brand Ludic Opens Debut Store in Goa",
-    "summary": "Lifestyle footwear brand Ludic launched its first brick-and-mortar store in Goa following strong sales of its new slider collection."
+    "category": "Crime",
+    "headline": "13 youths rescued near Karnataka border",
+    "summary": "A multi-agency search operation successfully rescued 13 youths who went missing in a dense forest near the Karnataka-Goa border. All individuals were safely located after being stuck."
   },
   {
     "rank": 8,
-    "category": "Business",
-    "headline": "Goa Scores High on Human Development and Growth Indicators",
-    "summary": "As Goa marks 65 years since liberation, recent data reflects strong performance in economic growth and per capita metrics compared to larger Indian states."
+    "category": "Crime",
+    "headline": "Youths rescued from border forest",
+    "summary": "Authorities confirmed the safe rescue of 13 youngsters stranded in the forest along the Karnataka-Goa border. The successful operation concluded after a coordinated search by local and neighboring officers."
   },
   {
     "rank": 9,
-    "category": "Politics",
-    "headline": "Model Code of Conduct Expected in Goa by January",
-    "summary": "The Chief Electoral Officer stated that the Model Code of Conduct is anticipated to come into force in January as election readiness evaluations continue."
+    "category": "Crime",
+    "headline": "Lost trekkers rescued in border forest",
+    "summary": "Forest and police officials rescued a group of youths who lost their way while trekking in the border sanctuary. The rescue operation lasted nearly 24 hours before locating the stranded individuals."
   },
   {
     "rank": 10,
-    "category": "Civic",
-    "headline": "Errors Cause Delay for 50,000 Ujjwala Scheme Applicants in Goa",
-    "summary": "The Goa government directed 50,000 Ujjwala Yojana applicants to correct errors in their submissions within seven days to receive delayed benefits."
+    "category": "Sports",
+    "headline": "Mumbai Meteors defeat Goa Guardians",
+    "summary": "The Mumbai Meteors secured a thrilling victory against the Goa Guardians in the Prime Volleyball League. The win helped cement their competitive standing in the tournament."
   },
   {
     "rank": 11,
-    "category": "Politics",
-    "headline": "Vijai Sardesai Calls on Youth to Lead Goa's 'Second Liberation'",
-    "summary": "Goa Forward Party chief Vijai Sardesai stated that Rahul Gandhi's upcoming visit should inspire younger generations to actively protect state resources and identity."
+    "category": "Sports",
+    "headline": "Amit Gulia stars in PVL semifinal berth",
+    "summary": "Riding on a stellar performance by Amit Gulia, the Mumbai Meteors defeated the Goa Guardians. The victory officially secured the team a much-coveted spot in the tournament semifinals."
   },
   {
     "rank": 12,
-    "category": "Politics",
-    "headline": "Congress Challenges Registration of 'Goa Congress Party'",
-    "summary": "The Congress party filed an objection with the Election Commission of India against registering an entity titled 'Goa Congress Party' ahead of assembly polls."
+    "category": "Sports",
+    "headline": "Mumbai Meteors edge past Goa Guardians",
+    "summary": "In a closely contested Prime Volleyball League match, the Mumbai Meteors edged past the Goa Guardians. The narrow win propelled Mumbai into the upcoming league semi-finals."
   },
   {
     "rank": 13,
-    "category": "Sports",
-    "headline": "Goa Hosts Indian Premier League Player Auction",
-    "summary": "Franchises assembled in Goa to finalize player trades and complete their squads during the latest Indian Premier League auction."
+    "category": "Crime",
+    "headline": "Key accused arrested in Goa casino extortion",
+    "summary": "Police arrested a key accused linked to a high-profile Goa casino firing and a Rs 10 crore extortion case. The investigation revealed connections to an interstate criminal network."
   },
   {
     "rank": 14,
-    "category": "Business",
-    "headline": "IHG Signs Agreement to Launch Crowne Plaza in Goa",
-    "summary": "IHG Hotels & Resorts has signed a management deal to debut its Crowne Plaza brand in Goa, expanding its luxury hospitality presence."
+    "category": "Crime",
+    "headline": "Lawrence gang member arrested in MP",
+    "summary": "Following a casino shootout investigation in Goa, police tracked a money trail leading to the arrest of a Lawrence gang member in Madhya Pradesh. Authorities have amassed substantial evidence in the sprawling case."
   },
   {
     "rank": 15,
-    "category": "Politics",
-    "headline": "Goa CM Sparks Row Over Live-In Relationship Remarks",
-    "summary": "Chief Minister Pramod Sawant faced criticism after making public comments linking live-in relationships to an increase in reported crime cases."
+    "category": "Crime",
+    "headline": "Charge sheet filed in Goa casino shooting",
+    "summary": "Investigators filed an extensive 1,700-page charge sheet detailing a casino shootout in Goa where multiple shots were fired. The breakthrough led law enforcement to apprehend suspects across state lines."
   },
   {
     "rank": 16,
-    "category": "Entertainment",
-    "headline": "Sustainable Fashion Show Celebrates Eco-Friendly Style in Goa",
-    "summary": "Eco-conscious apparel label No Nasties hosted an 'Unfashion' runway show in Goa to promote sustainable clothing and community engagement."
+    "category": "Politics",
+    "headline": "Rahul Gandhi addresses education crisis",
+    "summary": "Rahul Gandhi traveled to Goa to host the 'Chhatron Ki Goonj' event to discuss pressing educational challenges with students. The pre-election outreach sought to engage young voters on academic concerns."
   },
   {
     "rank": 17,
-    "category": "Politics",
-    "headline": "Revolutionary Goans Party Adjusts Assembly Seat Demand to 11",
-    "summary": "RGP leader Viresh Borkar affirmed party cohesion while lowering their target seat allocation demand to 11 for the upcoming state elections."
+    "category": "Business",
+    "headline": "Goa ranks high in economic and human development",
+    "summary": "As Goa marks 65 years since liberation, a business report highlights the small state's impressive strides in economic growth and human development indices. The region continues to outperform several national averages."
   },
   {
     "rank": 18,
-    "category": "General",
-    "headline": "Prudent Media Releases Afternoon Konkani Bulletin",
-    "summary": "Local outlet Prudent Media Goa broadcasted its daily afternoon news update covering key regional stories in Konkani."
+    "category": "Politics",
+    "headline": "Kejriwal announces Goa poll promises",
+    "summary": "Aam Aadmi Party leader Arvind Kejriwal announced sweeping poll promises for Goa, including 15,000 government jobs and an 80% quota in the private sector for locals. The pledges target employment concerns ahead of elections."
   },
   {
     "rank": 19,
-    "category": "Tourism",
-    "headline": "Shifting Culinary Trends Across Goa's Beach Shacks",
-    "summary": "A culinary report explores how traditional beach shacks in Goa are diversifying menus from local classics to popular North Indian dishes."
+    "category": "General",
+    "headline": "Konkani Prime News broadcast",
+    "summary": "Local news channels broadcasted daily updates covering regional developments, cultural events, and political happenings across Goa in the Konkani language."
   },
   {
     "rank": 20,
-    "category": "Civic",
-    "headline": "High Court Demands List of Registered Sand Mining Vessels",
-    "summary": "The High Court bench in Goa instructed the Captain of Ports to present a detailed roster of all registered sand mining craft by next week."
+    "category": "Business",
+    "headline": "Unichem receives USFDA EIR for Goa facility",
+    "summary": "Unichem Laboratories announced it has received an Establishment Inspection Report from the USFDA for its Goa manufacturing facility. The update follows a Voluntary Action Indicated classification."
   },
   {
     "rank": 21,
-    "category": "Civic",
-    "headline": "Goa Cabinet Approves ₹4.9 Crore for Electric Buses",
-    "summary": "The state cabinet sanctioned funding to support 26 electric buses and approved the comprehensive Library Policy spanning 2026–2036."
+    "category": "Tourism",
+    "headline": "Minister pitches cultural tourism beyond beaches",
+    "summary": "Goa's Tourism Minister advocated for promoting cultural tourism to showcase the state's rich heritage beyond its famous coastline. The initiative aims to diversify visitor experiences across the region."
   },
   {
     "rank": 22,
-    "category": "Civic",
-    "headline": "Goa Signs Agreement for Free Cardiac Care",
-    "summary": "The Goa government partnered with the Sri Sathya Sai Seva Trust to offer free heart treatment and surgeries to residents."
+    "category": "General",
+    "headline": "Goa welcomes Lucky in regional news",
+    "summary": "Local publications highlighted cultural and community developments under the feature 'Goa gets Lucky', reflecting unique human-interest stories from across the state."
   },
   {
     "rank": 23,
-    "category": "Entertainment",
-    "headline": "International Students Mark Goa Liberation Day with Arts Event",
-    "summary": "Foreign students residing in Goa organized classical dance and music showcases to mark Goa Liberation Day festivities."
+    "category": "Crime",
+    "headline": "Khair logs seized at Advoi",
+    "summary": "Authorities seized 90 illegal khair logs during a targeted operation in Advoi. The crackdown highlights ongoing efforts to curb unauthorized timber smuggling in the state's forested belts."
   },
   {
     "rank": 24,
-    "category": "Politics",
-    "headline": "Congress Expected to Announce First Candidate List Soon",
-    "summary": "The Congress party plans to release its preliminary list of candidates for the upcoming Goa legislative assembly elections by December 20."
+    "category": "Tourism",
+    "headline": "Advance bookings surge for Goa and Chikkamagaluru",
+    "summary": "Travel trends reveal massive advance hotel bookings, with travelers securing stays in popular destinations like Goa months ahead of peak holiday seasons. The surge underscores strong domestic tourism demand."
   },
   {
     "rank": 25,
-    "category": "Sports",
-    "headline": "Kolkata Thunderbolts Defeat Goa Guardians in Volleyball Match",
-    "summary": "Kolkata Thunderbolts rallied from behind to secure a four-set victory against Goa Guardians in the Prime Volleyball League."
+    "category": "Civic",
+    "headline": "Seminarians sound alarm over heritage threat",
+    "summary": "Rachol Seminarians raised public concerns regarding unchecked development projects threatening Goa's historical architecture and cultural heritage. They called for stricter preservation measures to protect local landmarks."
   },
   {
     "rank": 26,
-    "category": "Business",
-    "headline": "Diamond Trade Event Displays 500,000 Designs in Goa",
-    "summary": "The IGI D Show opened in Goa, gathering international diamond manufacturers and retailers to exhibit over 500,000 jewelry designs."
+    "category": "Politics",
+    "headline": "UP CM urges commitment to national unity",
+    "summary": "Uttar Pradesh Chief Minister Yogi Adityanath urged citizens to strengthen their commitment to unity and sovereignty on the occasion of Goa Liberation Day."
   },
   {
     "rank": 27,
-    "category": "General",
-    "headline": "Jesuit Organization Hosts Bal Mela for Local Children",
-    "summary": "A festive 'Bal Mela' organized by Jesuits in Goa brought recreational games and educational activities to 95 underprivileged children."
+    "category": "Crime",
+    "headline": "Three arrested in Goa casino firing case",
+    "summary": "Police arrested three individuals in connection with the recent Goa casino firing, while the main shooter remains at large. Law enforcement teams are continuing manhunt efforts across state borders."
   },
   {
     "rank": 28,
-    "category": "Civic",
-    "headline": "Goa Installs Turtle Protection Devices on Trawlers",
-    "summary": "The Fisheries Department began equipping commercial fishing trawlers with Turtle Excluder Devices to safeguard marine life off Goa's coast."
+    "category": "Politics",
+    "headline": "GFP calls for Gen Z-led second liberation",
+    "summary": "Goa Forward Party leader Vijai Sardesai stated that Rahul Gandhi's visit should ignite a 'second liberation' movement led by Gen Z to rescue the state from current governance challenges."
   },
   {
     "rank": 29,
-    "category": "Civic",
-    "headline": "Goa Relaunches Griha Aadhar Scheme with Higher Payouts",
-    "summary": "The Goa state administration relaunched its Griha Aadhar initiative, providing increased monthly financial assistance to eligible homemakers."
+    "category": "Politics",
+    "headline": "Kharge recalls Nehru's role in Goa liberation",
+    "summary": "Congress President Mallikarjun Kharge publicly recalled Jawaharlal Nehru's decisive leadership during the historic military action that led to Goa's liberation from colonial rule."
   },
   {
     "rank": 30,
-    "category": "Civic",
-    "headline": "Goa CM Distributes Government Job Letters to Freedom Fighters' Kin",
-    "summary": "Chief Minister Pramod Sawant presented official job appointment letters to ten descendants of freedom fighters under a state welfare scheme."
+    "category": "Entertainment",
+    "headline": "Unfashion show celebrates sustainable style",
+    "summary": "The 'No Nasties' Unfashion show held in Goa celebrated sustainable fashion practices and community spirit. The eco-friendly event brought together conscious creators and local residents."
   },
   {
     "rank": 31,
-    "category": "Sports",
-    "headline": "Goan Athlete Lalaksh Shirodkar Chosen to Represent India",
-    "summary": "Young Goan sports prodigy Lalaksh Shirodkar secured selection to compete on behalf of India in an upcoming international sporting event."
+    "category": "Crime",
+    "headline": "Belagavi officers rescue lost youths",
+    "summary": "Forest and police officers from Belagavi successfully rescued two youths who lost their way inside a dense Goa forest. The coordinated interstate search prevented any severe injuries."
   },
   {
     "rank": 32,
+    "category": "General",
+    "headline": "Reflecting on migrant worker hardships",
+    "summary": "An editorial commentary reflects on the systemic invisibility of migrant workers from Goa to industrial sectors elsewhere, noting they often gain public attention only following tragic accidents."
+  },
+  {
+    "rank": 33,
     "category": "Tourism",
-    "headline": "Outbound Flight Fares Spike After New Year in Goa",
-    "summary": "Travelers planning holiday visits to Goa face steep return airfares for flights departing between January 2 and January 4."
+    "headline": "Exploring Goa's hidden historical sites",
+    "summary": "Travel guides spotlight seven lesser-known historical locations in Goa that offer visitors a glimpse into the state's diverse past, far away from the typical beach itineraries."
+  },
+  {
+    "rank": 34,
+    "category": "Entertainment",
+    "headline": "Goan Chaplaincy UK hosts Christmas carols",
+    "summary": "The Goan Chaplaincy in the United Kingdom successfully hosted its second annual community Christmas carols event, bringing together the diaspora to celebrate festive traditions."
+  },
+  {
+    "rank": 35,
+    "category": "Crime",
+    "headline": "11 trekkers rescued on Goa-Karnataka border",
+    "summary": "Rescue teams safely located and brought back 11 trekkers who lost their way in the thick forests along the Goa-Karnataka border after a frantic search operation."
+  },
+  {
+    "rank": 36,
+    "category": "Civic",
+    "headline": "NH-66 work sparks Dramapur flood fears",
+    "summary": "Residents of Dramapur expressed serious concerns that ongoing highway expansion work on National Highway 66 could trigger severe artificial flooding during heavy rains."
+  },
+  {
+    "rank": 37,
+    "category": "Crime",
+    "headline": "Smuggling racket uncovered in Sattari",
+    "summary": "A fresh illegal khair wood smuggling racket has surfaced in the Sattari taluka, prompting forest officials to intensify monitoring and clamp down on illicit logging rings."
+  },
+  {
+    "rank": 38,
+    "category": "Crime",
+    "headline": "Main shooter in casino case arrested",
+    "summary": "In a major breakthrough, the primary shooter involved in the Goa casino shootout case was successfully apprehended by police from Madhya Pradesh."
+  },
+  {
+    "rank": 39,
+    "category": "Politics",
+    "headline": "Reflections on Goa's unfulfilled liberation ideals",
+    "summary": "Opinion pieces on Liberation Day argue that modern Goa has fallen short of the socio-economic and political ideals envisioned by freedom fighters during the anti-colonial struggle."
+  },
+  {
+    "rank": 40,
+    "category": "Politics",
+    "headline": "Rahul Gandhi schedules Goa visit for youth dialogue",
+    "summary": "Congress leader Rahul Gandhi is set to visit Goa to interact with young citizens and students through the 'Chhatron Ki Goonj' initiative, focusing heavily on education and local opportunities."
+  },
+  {
+    "rank": 41,
+    "category": "General",
+    "headline": "Afternoon Konkani news updates",
+    "summary": "Regional news networks broadcasted midday updates covering current affairs, civic updates, and local developments in Konkani."
+  },
+  {
+    "rank": 42,
+    "category": "Politics",
+    "headline": "Poll code expected in January, says CEO",
+    "summary": "The Chief Electoral Officer indicated that the Model Code of Conduct for upcoming elections is likely to come into force in January, prompting administrative preparations across departments."
+  },
+  {
+    "rank": 43,
+    "category": "Politics",
+    "headline": "Congress ramps up outreach for Rahul's visit",
+    "summary": "Local Congress organizers intensified preparations and outreach campaigns in Mapusa to mobilize Gen Z voters ahead of Rahul Gandhi's scheduled public address."
+  },
+  {
+    "rank": 44,
+    "category": "General",
+    "headline": "Looking back at Goa's swift liberation",
+    "summary": "Historical retrospectives examine the rapid military surrender of Portuguese forces and the events that swiftly brought freedom to Goa in December 1961."
+  },
+  {
+    "rank": 45,
+    "category": "Business",
+    "headline": "High flight prices outbound from Goa in January",
+    "summary": "Tourists planning a New Year getaway to Goa are advised to check return airfares first, as flight tickets out of the state between January 2 and 4 are currently seeing a massive surge."
+  },
+  {
+    "rank": 46,
+    "category": "Politics",
+    "headline": "Election Commission to assess Goa's readiness",
+    "summary": "With the poll code on the horizon, the Election Commission is gearing up to review Goa's electoral readiness with a strict focus on cracking down on cash distribution and illegal freebies."
+  },
+  {
+    "rank": 47,
+    "category": "General",
+    "headline": "Exhibiting Goa's archival legacy of resistance",
+    "summary": "A special historical archive highlights rare documents and resistance literature detailing Goa's spirited struggle and pushback against European colonial rule."
+  },
+  {
+    "rank": 48,
+    "category": "Tourism",
+    "headline": "International students celebrate Liberation Day",
+    "summary": "International students studying in Goa participated in local Liberation Day commemorations by showcasing classical Indian art forms and cultural performances."
+  },
+  {
+    "rank": 49,
+    "category": "Crime",
+    "headline": "Belagavi trekkers traced after massive search",
+    "summary": "A 24-hour search and rescue operation successfully traced 13 trekkers from Belagavi who went missing inside a dense wildlife sanctuary along the Goa border."
+  },
+  {
+    "rank": 50,
+    "category": "Tourism",
+    "headline": "Evolution of Goa's iconic beach shacks",
+    "summary": "A culinary feature explores how Goa's classic beach shacks have evolved over the decades, transitioning from simple home-cooked meals like Cafreal to diverse international menus."
   }
 ]
